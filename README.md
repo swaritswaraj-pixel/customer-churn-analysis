@@ -5,8 +5,9 @@ Analyzed 7,043 customer records using Apple Numbers to identify churn patterns a
 
 ## Tools Used
 - Apple Numbers
+## Dashboard Preview
 
-## Key Results
+![Customer Churn Dashboard](Customer%20Churn%20Dashboard.png)## Key Results
 - Overall churn rate: 26.54%
 - Customer retention rate: 73.46%
 - Highest churn rate: Electronic check (45.29%)
