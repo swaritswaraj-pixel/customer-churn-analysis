@@ -32,5 +32,34 @@ Analyzed 7,043 customer records using Apple Numbers to identify churn patterns a
 - Test targeted retention campaigns.
 - Monitor churn rates by payment method.
 
+## Dataset Information
+- Total customer records: 7,043
+- Analysis type: Customer Churn Analysis
+- Tool used: Apple Numbers
+- Key variables: Churn status and payment method
+
+## Business Insights
+- Electronic check customers have the highest churn rate (45.29%).
+- Automatic credit card customers have the lowest churn rate (15.24%).
+- The overall churn rate is 26.54%.
+
+## Business Recommendations
+- Investigate the reasons behind high electronic check churn.
+- Develop targeted customer retention campaigns.
+- Test incentives for automatic payment adoption.
+- Monitor churn rates regularly.
+
+## Project Files
+- Customer Churn Dashboard.png
+- Customer_Churn_Project_Report.docx
+
+## Skills Demonstrated
+- Data Cleaning
+- KPI Calculation
+- Exploratory Data Analysis
+- Dashboard Development
+- Business Reporting
+- Business Decision-Making
+- 
 ## Project Limitations
 The analysis identifies patterns, not causes. Other customer characteristics may explain the differences in churn rates.
