@@ -7,13 +7,8 @@ Analyzed 7,043 customer records using Apple Numbers to identify churn patterns a
 - Apple Numbers
 ## Dashboard Preview
 
-Customer Churn Dashboard
-<img width="3200" height="2180" alt="Customer Churn Dashboard-2" src="https://github.com/user-attachments/assets/bd231221-5b08-4975-acf2-2c79c739aaa6" />
-
-- Overall churn rate: 26.54%
-- Customer retention rate: 73.46%
-- Highest churn rate: Electronic check (45.29%)
-- Lowest churn rate: Automatic credit card (15.24%)
+## Customer Churn Dashboard 
+<img width="3200" height="2180" alt="Customer Churn Dashboard-2" src="https://github.com/user-attachments/assets/b1f4c5a2-9549-4b73-a7eb-25f7a6ef1b4a" />
 
 ## Business Recommendations
 - Investigate why electronic check customers churn more often.
