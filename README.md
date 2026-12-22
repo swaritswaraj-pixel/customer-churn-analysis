@@ -5,7 +5,17 @@ Analyzed 7,043 customer records using Apple Numbers to identify churn patterns a
 
 ## Tools Used
 - Apple Numbers
-## Dashboard Preview
+## Key Results
+
+| Metric | Value |
+|---|---:|
+| Total Customers | 7,043 |
+| Churned Customers | 1,869 |
+| Retained Customers | 5,174 |
+| Overall Churn Rate | 26.54% |
+| Retention Rate | 73.46% |
+| Highest Churn Rate | 45.29% |
+| Lowest Churn Rate | 15.24% |
 
 ## Customer Churn Dashboard 
 <img width="3200" height="2180" alt="Customer Churn Dashboard-2" src="https://github.com/user-attachments/assets/b1f4c5a2-9549-4b73-a7eb-25f7a6ef1b4a" />
